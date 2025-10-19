@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Docplanner Group</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Docplanner Group">
+        <span class="brand-mark" aria-hidden="true">●</span>
+        <span class="brand-text">Docplanner Group</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#careers">Career</a></li>
+          <li class="has-sub">
+            <a href="#departments">Departments</a>
+            <ul class="subnav" aria-label="Sous-menu Départements">
+              <li><a href="#dept-marketing">Marketing & PR</a></li>
+              <li><a href="#dept-success">Customer Success & Sales</a></li>
+              <li><a href="#dept-it">IT, Product, Data</a></li>
+              <li><a href="#dept-finance">Finance & Administration</a></li>
+              <li><a href="#dept-hr">HR & more</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Helping people live longer, healthier lives</h1>
+          <p>
+            Docplanner is creating a healthcare ecosystem that seamlessly connects patients with doctors while
+            integrating smart tools to provide quicker, more precise diagnoses and treatments, with the goal of supporting
+            1 billion patient visits annually within the next decade.
+          </p>
+          <p class="muted">
+            We also help doctors to better manage their practice and build their online reputation.
+          </p>
+        </div>
+        <div class="hero-media" aria-hidden="true">
+          <svg class="hero-illustration" viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="20" width="80" height="60" rx="10" fill="#00b39b" opacity="0.25"/>
+            <rect x="60" y="50" width="80" height="60" rx="10" fill="#3d83df" opacity="0.25"/>
+            <rect x="120" y="20" width="80" height="60" rx="10" fill="#1b2734" opacity="0.25"/>
+            <g transform="translate(40,120)">
+              <circle cx="40" cy="20" r="20" fill="#00b39b"/>
+              <rect x="0" y="50" width="160" height="18" rx="9" fill="#3d83df"/>
+              <rect x="20" y="74" width="120" height="10" rx="5" fill="#c7d2fe"/>
+            </g>
+            <g transform="translate(165,40)">
+              <rect x="-10" y="-10" width="20" height="20" rx="3" fill="#00b39b"/>
+              <path d="M0 -5 L0 5 M-5 0 L5 0" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="tiles" aria-labelledby="tiles-heading">
+      <div class="container">
+        <h2 id="tiles-heading" class="sr-only">Solutions</h2>
+        <div class="tiles-grid">
+          <article class="tile tile-patients">
+            <header>
+              <span class="tile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#fff" d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5Zm0 2c-4.418 0-8 1.79-8 4v2h16v-2c0-2.21-3.582-4-8-4Z"/></svg>
+              </span>
+              <div>
+                <h3>For patients</h3>
+                <p>Find a doctor, book a visit and solve any health-related doubt</p>
+              </div>
+            </header>
+            <label class="select-label" for="patients-country">Choose country</label>
+            <select id="patients-country" class="country-select">
+              <option>Argentina</option>
+              <option>Brazil</option>
+              <option>Chile</option>
+              <option>Colombia</option>
+              <option>Czech</option>
+              <option>Germany</option>
+              <option>Italy</option>
+              <option>Mexico</option>
+              <option>Peru</option>
+              <option>Poland</option>
+              <option>Portugal</option>
+              <option>Spain</option>
+              <option>Turkey</option>
+            </select>
+          </article>
+          <article class="tile tile-doctors">
+            <header>
+              <span class="tile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#fff" d="M19 10h-2V8a5 5 0 0 0-10 0v2H5a1 1 0 0 0-1 1v9h4v-6h8v6h4v-9a1 1 0 0 0-1-1Zm-6 0h-2V8a3 3 0 0 1 6 0v2Z"/></svg>
+              </span>
+              <div>
+                <h3>For doctors</h3>
+                <p>Save time managing visits and cut no-shows by half</p>
+              </div>
+            </header>
+            <label class="select-label" for="doctors-country">Choose country</label>
+            <select id="doctors-country" class="country-select">
+              <option>Argentina</option>
+              <option>Brazil</option>
+              <option>Chile</option>
+              <option>Colombia</option>
+              <option>Czech</option>
+              <option>Germany</option>
+              <option>Italy</option>
+              <option>Mexico</option>
+              <option>Peru</option>
+              <option>Poland</option>
+              <option>Spain</option>
+              <option>Turkey</option>
+            </select>
+          </article>
+          <article class="tile tile-clinics">
+            <header>
+              <span class="tile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#fff" d="M3 10v10h6v-6h6v6h6V10L12 3 3 10Z"/></svg>
+              </span>
+              <div>
+                <h3>For clinics</h3>
+                <p>Deliver an exceptional patient experience in your clinic</p>
+              </div>
+            </header>
+            <div class="clinic-variants">
+              <div class="clinic-variant">
+                <h4>2 to 20 specialists</h4>
+                <ul class="link-list">
+                  <li><a href="#">Brazil</a></li>
+                  <li><a href="#">Czech</a></li>
+                  <li><a href="#">Italy</a></li>
+                  <li><a href="#">Mexico</a></li>
+                  <li><a href="#">Poland</a></li>
+                  <li><a href="#">Spain</a></li>
+                  <li><a href="#">Turkey</a></li>
+                </ul>
+              </div>
+              <div class="clinic-variant">
+                <h4>More than 20 specialists</h4>
+                <ul class="link-list">
+                  <li><a href="#">Brazil</a></li>
+                  <li><a href="#">Italy</a></li>
+                  <li><a href="#">Mexico</a></li>
+                  <li><a href="#">Poland</a></li>
+                  <li><a href="#">Spain</a></li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="platform" aria-labelledby="platform-heading">
+      <div class="container platform-grid">
+        <div>
+          <h2 id="platform-heading">The world's biggest healthcare platform</h2>
+          <p>
+            We work from 11 offices all over the world, bringing Docplanner Group to life in 13 countries.
+          </p>
+          <p class="muted">
+            Leader in 13 countries: Poland, Brazil, Mexico, Spain, Italy, Germany, Turkey, Colombia, Czech Republic,
+            Portugal, Argentina, Peru and Chile
+          </p>
+        </div>
+        <ul class="kpi-list" aria-label="Indicateurs clés">
+          <li class="kpi">
+            <div class="kpi-value">22,000,000</div>
+            <div class="kpi-label">appointments <span class="muted">booked last month</span></div>
+          </li>
+          <li class="kpi">
+            <div class="kpi-value">80,000,000</div>
+            <div class="kpi-label">patients <span class="muted">visit our websites each month</span></div>
+          </li>
+          <li class="kpi">
+            <div class="kpi-value">260,000</div>
+            <div class="kpi-label">active doctors <span class="muted">trust our solutions</span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="careers" id="careers" aria-labelledby="careers-heading">
+      <div class="container">
+        <div class="careers-intro">
+          <h2 id="careers-heading">Improve the lives of millions. Change yours forever.</h2>
+          <p>More than 2800 teammates share our same vision, goals and passion.</p>
+          <a class="btn btn-primary" href="#">See all current openings</a>
+        </div>
+        <ul class="offices-list" aria-label="Nos bureaux">
+          <li class="office">
+            <img src="images/offices/1.jpg" alt="Warsaw office">
+            <div class="office-info"><span>Warsaw</span><a href="#" class="btn btn-ghost">See openings</a></div>
+          </li>
+          <li class="office">
+            <img src="images/offices/2.jpg" alt="Barcelona office">
+            <div class="office-info"><span>Barcelona</span><a href="#" class="btn btn-ghost">See openings</a></div>
+          </li>
+          <li class="office">
+            <img src="images/offices/3.jpg" alt="Munich office">
+            <div class="office-info"><span>Munich</span><a href="#" class="btn btn-ghost">See openings</a></div>
+          </li>
+          <li class="office">
+            <img src="images/offices/4.jpg" alt="Istanbul office">
+            <div class="office-info"><span>Istanbul</span><a href="#" class="btn btn-ghost">See openings</a></div>
+          </li>
+          <li class="office">
+            <img src="images/offices/5.jpg" alt="Rome office">
+            <div class="office-info"><span>Rome</span><a href="#" class="btn btn-ghost">See openings</a></div>
+          </li>
+          <li class="office">
+            <img src="images/offices/6.jpg" alt="Bologna office">
+            <div class="office-info"><span>Bologna</span><a href="#" class="btn btn-ghost">See openings</a></div>
+          </li>
+          <li class="office">
+            <img src="images/offices/7.jpg" alt="Curitiba office">
+            <div class="office-info"><span>Curitiba</span><a href="#" class="btn btn-ghost">See openings</a></div>
+          </li>
+          <li class="office">
+            <img src="images/offices/8.jpg" alt="Rio de Janeiro office">
+            <div class="office-info"><span>Rio Janeiro</span><a href="#" class="btn btn-ghost">See openings</a></div>
+          </li>
+          <li class="office">
+            <img src="images/offices/9.jpg" alt="Mexico City office">
+            <div class="office-info"><span>Mexico City</span><a href="#" class="btn btn-ghost">See openings</a></div>
+          </li>
+          <li class="office">
+            <img src="images/offices/10.jpg" alt="Bogota office">
+            <div class="office-info"><span>Bogota</span><a href="#" class="btn btn-ghost">See openings</a></div>
+          </li>
+          <li class="office">
+            <img src="images/offices/11.jpg" alt="Amsterdam office">
+            <div class="office-info"><span>Amsterdam</span><a href="#" class="btn btn-ghost">See openings</a></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>
+        We are leaders in 13 countries: Poland, Turkey, Spain, Italy, Germany, Czech Republic, Portugal, Mexico, Colombia,
+        Brazil, Argentina, Peru and Chile
+      </p>
+      <p class="muted">© 2025 Docplanner.com</p>
+    </div>
+  </footer>
+
+  <span class="sr-only" id="departments">Departments</span>
+  <span class="sr-only" id="dept-marketing">Marketing & PR</span>
+  <span class="sr-only" id="dept-success">Customer Success & Sales</span>
+  <span class="sr-only" id="dept-it">IT, Product, Data</span>
+  <span class="sr-only" id="dept-finance">Finance & Administration</span>
+  <span class="sr-only" id="dept-hr">HR & more</span>
+</body>
+</html>
+
